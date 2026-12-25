@@ -18,6 +18,7 @@ A full-stack MERN CMS for an environmental group. It has public pages for visito
 - Local development uploads by default
 - Cloudinary-ready uploads when credentials are added
 - Portable media URLs so uploaded images render correctly in local and deployed environments
+- 
 
 ## Tech Stack
 
